@@ -1,0 +1,2 @@
+pent type:OX
+price :per pen 10rs
